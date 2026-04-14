@@ -1,20 +1,20 @@
 {
-  "name": "Lady Anne",
-  "short_name": "Lady",
+  "name": "Neils_yade",
+  "short_name": "Neils_yade",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/ladyanne/",
-  "scope": "/ladyanne/",
+  "start_url": "/nailsyade/",
+  "scope": "/nailsyade/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/ladyanne/icons/icon-192x192.png",
+      "src": "/nailsyade/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/ladyanne/icons/icon-512x512.png",
+      "src": "/nailsyade/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }

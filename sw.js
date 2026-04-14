@@ -1,22 +1,22 @@
-// sw.js - Service Worker para Lady Anne
+// sw.js - Service Worker para Neils_yade
 
-const CACHE_NAME = 'ladyanne-v1';
+const CACHE_NAME = 'nailsyade-v1';
 const urlsToCache = [
-  '/ladyanne/',
-  '/ladyanne/index.html',
-  '/ladyanne/admin.html',
-  '/ladyanne/admin-login.html',
-  '/ladyanne/setup-wizard.html',
-  '/ladyanne/editar-negocio.html',
-  '/ladyanne/manifest.json',
-  '/ladyanne/icons/icon-72x72.png',
-  '/ladyanne/icons/icon-96x96.png',
-  '/ladyanne/icons/icon-128x128.png',
-  '/ladyanne/icons/icon-144x144.png',
-  '/ladyanne/icons/icon-152x152.png',
-  '/ladyanne/icons/icon-192x192.png',
-  '/ladyanne/icons/icon-384x384.png',
-  '/ladyanne/icons/icon-512x512.png'
+  '/nailsyade/',
+  '/nailsyade/index.html',
+  '/nailsyade/admin.html',
+  '/nailsyade/admin-login.html',
+  '/nailsyade/setup-wizard.html',
+  '/nailsyade/editar-negocio.html',
+  '/nailsyade/manifest.json',
+  '/nailsyade/icons/icon-72x72.png',
+  '/nailsyade/icons/icon-96x96.png',
+  '/nailsyade/icons/icon-128x128.png',
+  '/nailsyade/icons/icon-144x144.png',
+  '/nailsyade/icons/icon-152x152.png',
+  '/nailsyade/icons/icon-192x192.png',
+  '/nailsyade/icons/icon-384x384.png',
+  '/nailsyade/icons/icon-512x512.png'
 ];
 
 // ============================================
@@ -108,7 +108,7 @@ self.addEventListener('fetch', event => {
           }
           // Si no hay cache y es imagen, devolver icon por defecto
           if (event.request.url.match(/\.(jpg|jpeg|png|gif|svg|webp)$/)) {
-            return caches.match('/ladyanne/icons/icon-192x192.png');
+            return caches.match('/nailsyade/icons/icon-192x192.png');
           }
           return new Response('Error de red', { status: 408 });
         });
@@ -138,6 +138,6 @@ self.addEventListener('message', event => {
   }
 });
 
-console.log('✅ Service Worker configurado para Lady Anne');
+console.log('✅ Service Worker configurado para Neils_yade');
 console.log('📦 Cache:', CACHE_NAME);
 console.log('📄 Archivos a cachear:', urlsToCache.length);

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Neils_yade</string>
+    <string name="title_activity_main">Neils_yade</string>
+    <string name="package_name">com.tusalon.nailsyade</string>
+    <string name="custom_url_scheme">com.tusalon.nailsyade</string>
+</resources>
